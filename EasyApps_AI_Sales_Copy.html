@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyApps AI – Fast Pass Access | Sales Copy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: #0a0a0a;
+      color: #f0f0f0;
+      line-height: 1.75;
+    }
+
+    a { color: #f5c518; text-decoration: none; }
+
+    /* ── HEADER ── */
+    .top-bar {
+      background: linear-gradient(135deg, #ff4500, #ff6b00);
+      text-align: center;
+      padding: 12px 20px;
+      font-size: 1rem;
+      font-family: Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .top-bar span { color: #fff200; }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(160deg, #0f0c29, #302b63, #24243e);
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+    .hero .eyebrow {
+      display: inline-block;
+      background: #f5c518;
+      color: #000;
+      font-size: 0.75rem;
+      font-family: Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 30px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.2;
+      max-width: 860px;
+      margin: 0 auto 20px;
+    }
+    .hero h1 span { color: #f5c518; }
+    .hero .sub {
+      font-size: 1.25rem;
+      color: #c9c9d3;
+      max-width: 680px;
+      margin: 0 auto 36px;
+      font-family: Arial, sans-serif;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff4500, #ff6b00);
+      color: #fff;
+      font-family: Arial, sans-serif;
+      font-size: 1.15rem;
+      font-weight: 800;
+      padding: 18px 48px;
+      border-radius: 8px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 0 6px 30px rgba(255, 69, 0, 0.5);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 40px rgba(255, 69, 0, 0.7);
+    }
+    .coupon-note {
+      margin-top: 16px;
+      font-size: 0.9rem;
+      color: #aaa;
+      font-family: Arial, sans-serif;
+    }
+    .coupon-note strong { color: #f5c518; }
+
+    /* ── SECTION BASE ── */
+    section { padding: 70px 20px; }
+    .container { max-width: 860px; margin: 0 auto; }
+
+    .section-label {
+      font-family: Arial, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #f5c518;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: clamp(1.6rem, 4vw, 2.5rem);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 18px;
+      line-height: 1.25;
+    }
+    h2 span { color: #f5c518; }
+    p { font-size: 1.05rem; color: #c9c9d3; margin-bottom: 18px; font-family: Arial, sans-serif; }
+
+    /* ── PROBLEM ── */
+    .problem { background: #111; }
+    .pain-list { list-style: none; margin-top: 20px; }
+    .pain-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid #222;
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+      color: #bbb;
+    }
+    .pain-list li:last-child { border-bottom: none; }
+    .pain-list li .icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+
+    /* ── STEPS ── */
+    .steps { background: #0d0d0d; }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .step-card {
+      background: linear-gradient(160deg, #1a1a2e, #16213e);
+      border: 1px solid #2a2a4a;
+      border-radius: 14px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    .step-number {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f5c518, #ff8c00);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #000;
+      margin: 0 auto 18px;
+      font-family: Arial, sans-serif;
+    }
+    .step-card h3 { font-size: 1.1rem; color: #fff; margin-bottom: 10px; }
+    .step-card p { font-size: 0.92rem; color: #9999bb; margin: 0; }
+
+    /* ── FEATURES ── */
+    .features { background: #111; }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .feature-card {
+      background: #161616;
+      border: 1px solid #252535;
+      border-radius: 12px;
+      padding: 26px 22px;
+    }
+    .feature-card .feat-icon { font-size: 2rem; margin-bottom: 14px; }
+    .feature-card h3 { font-size: 1rem; color: #fff; margin-bottom: 8px; }
+    .feature-card p { font-size: 0.88rem; color: #888; margin: 0; }
+
+    /* ── BUNDLE ── */
+    .bundle { background: linear-gradient(160deg, #0f0c29, #1a1040); }
+    .oto-list { margin-top: 36px; display: flex; flex-direction: column; gap: 20px; }
+    .oto-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(245, 197, 24, 0.25);
+      border-left: 4px solid #f5c518;
+      border-radius: 10px;
+      padding: 22px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .oto-info h3 { font-size: 1.05rem; color: #fff; margin-bottom: 6px; }
+    .oto-info p { font-size: 0.88rem; color: #999; margin: 0; max-width: 560px; }
+    .oto-price {
+      font-family: Arial, sans-serif;
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: #f5c518;
+      white-space: nowrap;
+    }
+
+    /* ── NO-SKILLS ── */
+    .no-skills { background: #0d0d0d; text-align: center; }
+    .no-skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .no-skill-item {
+      background: #161616;
+      border: 1px solid #252525;
+      border-radius: 10px;
+      padding: 24px 16px;
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+      color: #bbb;
+    }
+    .no-skill-item .check { color: #4ade80; font-size: 1.3rem; display: block; margin-bottom: 10px; }
+
+    /* ── GUARANTEE ── */
+    .guarantee {
+      background: #111;
+      text-align: center;
+    }
+    .guarantee-box {
+      border: 2px dashed #f5c518;
+      border-radius: 16px;
+      padding: 48px 36px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .guarantee-box .shield { font-size: 4rem; margin-bottom: 16px; display: block; }
+    .guarantee-box h2 { margin-bottom: 14px; }
+    .guarantee-box p { font-size: 0.97rem; }
+
+    /* ── FINAL CTA ── */
+    .final-cta {
+      background: linear-gradient(135deg, #ff4500, #cc2200);
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .final-cta h2 { color: #fff; margin-bottom: 16px; }
+    .final-cta p { color: rgba(255,255,255,0.85); max-width: 600px; margin: 0 auto 36px; }
+    .final-cta .cta-btn {
+      background: #fff200;
+      color: #000;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.3);
+    }
+    .final-cta .cta-btn:hover { box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #060606;
+      text-align: center;
+      padding: 30px 20px;
+      font-family: Arial, sans-serif;
+      font-size: 0.78rem;
+      color: #444;
+    }
+    footer strong { color: #666; }
+
+    /* ── DIVIDER ── */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #333, transparent);
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      .oto-card { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    LIMITED-TIME BUNDLE DEAL — Use Coupon <span>"EASYBUN15"</span> for Instant $15 OFF &nbsp;|&nbsp; 90% Discount Ending Soon
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="eyebrow">Fast Pass Access — Bundle Deal</div>
+    <h1>Build &amp; Sell <span>Professional Mobile Apps</span> in Minutes — No Coding Required</h1>
+    <p class="sub">
+      EasyApps AI is the world's first drag-and-drop AI mobile app builder that lets anyone
+      create, publish, and profit from iOS &amp; Android apps — starting today.
+    </p>
+    <a class="cta-btn" href="https://jvz3.com/c/1398133/431747" target="_blank">
+      YES! Get Instant Access Now &rarr;
+    </a>
+    <p class="coupon-note">Use coupon <strong>EASYBUN15</strong> at checkout to save an extra $15 instantly.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- PROBLEM -->
+  <section class="problem">
+    <div class="container">
+      <p class="section-label">The Problem</p>
+      <h2>Building Mobile Apps Has Always Been <span>Out of Reach</span> for Most People</h2>
+      <p>
+        Think about it — every time you've had a great app idea, one of these walls stopped you dead:
+      </p>
+      <ul class="pain-list">
+        <li><span class="icon">💸</span> Hiring a developer costs $5,000–$50,000+ and takes months.</li>
+        <li><span class="icon">😤</span> App store submissions are a nightmare of technical requirements.</li>
+        <li><span class="icon">⏳</span> Learning to code takes years you simply don't have.</li>
+        <li><span class="icon">🎨</span> Good design requires expensive designers and endless revisions.</li>
+        <li><span class="icon">🔁</span> Monthly SaaS tools bleed your budget dry with recurring fees.</li>
+      </ul>
+      <p style="margin-top: 24px;">
+        Until now, building a real mobile app meant either emptying your wallet or learning an entirely
+        new craft. <strong style="color:#fff;">EasyApps AI changes that completely.</strong>
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- HOW IT WORKS -->
+  <section class="steps">
+    <div class="container">
+      <p class="section-label">How It Works</p>
+      <h2>Go From Idea to Published App in <span>3 Simple Steps</span></h2>
+      <p>No experience needed. No tech headaches. Just results.</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Log In to Dashboard</h3>
+          <p>Get instant access to the clean, beginner-friendly EasyApps AI dashboard — up and running in seconds.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Choose a Template or Build from Scratch</h3>
+          <p>Pick from stunning Done-For-You templates or customise every element — colors, logo, layout, and text — to match your brand.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Publish &amp; Profit</h3>
+          <p>Hit one button to push your app live on iOS, Android, and 20+ app stores. Then sell it, keep it, or offer it as a service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="container">
+      <p class="section-label">What You Get</p>
+      <h2>Everything You Need to <span>Build, Launch &amp; Monetize</span> Apps</h2>
+      <p>EasyApps AI is loaded with professional tools that used to cost thousands of dollars to access.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feat-icon">🤖</div>
+          <h3>AI-Powered App Builder</h3>
+          <p>Drag-and-drop interface with AI assistance — create stunning apps without writing a single line of code.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">📱</div>
+          <h3>1-Click iOS &amp; Android Publishing</h3>
+          <p>Publish directly to 20+ app stores with one click. No technical submission process required.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🎨</div>
+          <h3>Done-For-You Templates</h3>
+          <p>Hundreds of stunning, conversion-optimised templates across 120+ niches — gaming, education, eCommerce, and more.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🖼️</div>
+          <h3>Built-In AI Stock Library</h3>
+          <p>Access AI-generated images, videos, music, and content directly inside the builder — no extra subscriptions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🔔</div>
+          <h3>1-Click Push Notifications</h3>
+          <p>Send mass messages and notifications to all your app users instantly to drive engagement and sales.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">💳</div>
+          <h3>Integrated Payments</h3>
+          <p>Accept payments via PayPal, Stripe, or cash directly inside your apps — no third-party setup needed.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">📊</div>
+          <h3>App Insights &amp; Analytics</h3>
+          <p>Track installs, views, and ratings for every app you create. Make data-driven decisions with confidence.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🏷️</div>
+          <h3>Commercial License Included</h3>
+          <p>Create and sell unlimited mobile apps to clients. Keep 100% of the profits with the included commercial rights.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">♾️</div>
+          <h3>One-Time Price. No Monthly Fees</h3>
+          <p>Pay once and use EasyApps AI for life. No subscriptions, no hidden costs, no nasty surprises.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- NO SKILLS NEEDED -->
+  <section class="no-skills">
+    <div class="container">
+      <p class="section-label">Zero Barrier to Entry</p>
+      <h2>You <span>Don't Need</span> Any of This to Succeed</h2>
+      <p>EasyApps AI was built so that absolutely anyone can create professional apps from day one.</p>
+      <div class="no-skills-grid">
+        <div class="no-skill-item"><span class="check">✓</span>No coding skills</div>
+        <div class="no-skill-item"><span class="check">✓</span>No design experience</div>
+        <div class="no-skill-item"><span class="check">✓</span>No copywriting skills</div>
+        <div class="no-skill-item"><span class="check">✓</span>No technical knowledge</div>
+        <div class="no-skill-item"><span class="check">✓</span>No prior app experience</div>
+        <div class="no-skill-item"><span class="check">✓</span>No monthly budget</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- BUNDLE BREAKDOWN -->
+  <section class="bundle">
+    <div class="container">
+      <p class="section-label">The Complete Bundle</p>
+      <h2>Get the <span>Full EasyApps AI Suite</span> at One Unbeatable Price</h2>
+      <p>
+        This Fast Pass Access bundle gives you the core product plus every upgrade at a massive 90% discount.
+        Each piece stacks on the last to multiply your results.
+      </p>
+      <div class="oto-list">
+        <div class="oto-card">
+          <div class="oto-info">
+            <h3>EasyApps AI — Business Edition (Base)</h3>
+            <p>Drag-and-drop AI app builder, 120+ niche templates, 1-click publishing to iOS &amp; Android, built-in AI stock library, push notifications, payment integration, analytics, and commercial license.</p>
+          </div>
+          <div class="oto-price">$26.99</div>
+        </div>
+        <div class="oto-card">
+          <div class="oto-info">
+            <h3>Upgrade 1 — Unlimited Edition</h3>
+            <p>Remove every limit. Unlock unlimited app creations, niches, languages, push notifications, SMS &amp; email campaigns, analytics, AI content, themes, and templates.</p>
+          </div>
+          <div class="oto-price">$67</div>
+        </div>
+        <div class="oto-card">
+          <div class="oto-info">
+            <h3>Upgrade 2 — Done-For-You Edition</h3>
+            <p>Our team sets up and monetizes your entire account. We create your app branding, drive targeted buyer traffic, and work 1-on-1 to get you earning 2–3 figures daily.</p>
+          </div>
+          <div class="oto-price">$97</div>
+        </div>
+        <div class="oto-card">
+          <div class="oto-info">
+            <h3>Upgrade 3 — Automation Profit</h3>
+            <p>Put your entire EasyApps AI account on autopilot. Self-updating AI content, 100% free automated traffic, affiliate offer promotion, and solo ads agency capability.</p>
+          </div>
+          <div class="oto-price">$47</div>
+        </div>
+        <div class="oto-card">
+          <div class="oto-info">
+            <h3>Upgrade 4 — Template Club</h3>
+            <p>Done-for-you AI templates with built-in free traffic. Add multiple passive income streams with proven, automated profit-cranking templates.</p>
+          </div>
+          <div class="oto-price">$67</div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top: 48px;">
+        <a class="cta-btn" href="https://jvz3.com/c/1398133/431747" target="_blank">
+          Claim the Full Bundle Now &rarr;
+        </a>
+        <p class="coupon-note" style="margin-top: 14px;">Apply coupon <strong>EASYBUN15</strong> at checkout for an instant $15 off.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GUARANTEE -->
+  <section class="guarantee">
+    <div class="container">
+      <div class="guarantee-box">
+        <span class="shield">🛡️</span>
+        <h2>100% Risk-Free <span>30-Day Money-Back Guarantee</span></h2>
+        <p>
+          Try EasyApps AI completely risk-free for a full 30 days. If you can't access the software and
+          our support team fails to resolve it, you'll receive a full refund — no questions asked.
+          You have absolutely nothing to lose and a profitable app business to gain.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Stop Watching Others Profit From Apps.<br>Start Building Yours Today.</h2>
+      <p>
+        The mobile app industry is worth hundreds of billions of dollars — and EasyApps AI hands you
+        the keys to claim your slice without developers, designers, or a big budget.
+        This bundle deal won't last. Once the timer hits zero, this price is gone.
+      </p>
+      <a class="cta-btn" href="https://jvz3.com/c/1398133/431747" target="_blank">
+        Get EasyApps AI — Fast Pass Access &rarr;
+      </a>
+      <p style="margin-top: 16px; font-size: 0.85rem; color: rgba(255,255,255,0.6);">
+        Use coupon <strong style="color:#fff200;">EASYBUN15</strong> for $15 off &nbsp;|&nbsp; 30-Day Money-Back Guarantee &nbsp;|&nbsp; Instant Access
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      <strong>Disclaimer:</strong> Results are not guaranteed or typical. Individual results will vary.
+      This page is not affiliated with Facebook or its associated entities. JVZoo® serves as the retailer.
+      "Lifetime" refers to the supported life of the product (approx. 5 years).
+    </p>
+    <p style="margin-top: 8px;">
+      &copy; 2026 EasyApps AI &mdash; All Rights Reserved &nbsp;|&nbsp;
+      <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+      <a href="#">Terms of Service</a> &nbsp;|&nbsp;
+      <a href="#">Refund Policy</a>
+    </p>
+  </footer>
+
+</body>
+</html>
